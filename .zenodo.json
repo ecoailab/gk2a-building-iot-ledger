@@ -1,0 +1,23 @@
+{
+  "title": "gk2a-building-iot-ledger",
+  "upload_type": "software",
+  "description": "Reference implementation for effective-sample-size, partial-F power, resampling, bootstrap, and provenance-tiered reproducibility ledgers for manuscript NCOMMS-26-056841. This software does not reproduce empirical GK-2A/building-IoT MI/CV values because raw data and the original analysis pipeline are unavailable in this repository. No manuscript DOI is claimed here; DOI status is pending future public release.",
+  "creators": [
+    {
+      "name": "Lee, Sangkeum",
+      "orcid": "0000-0001-6918-124X",
+      "affiliation": "Hanbat National University"
+    }
+  ],
+  "version": "0.1.0",
+  "publication_date": "2026-07-12",
+  "license": "MIT",
+  "keywords": [
+    "GK-2A",
+    "building IoT",
+    "effective sample size",
+    "blocked validation",
+    "partial-F power"
+  ],
+  "related_identifiers": []
+}

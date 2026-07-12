@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this reference implementation, please cite it."
+title: "gk2a-building-iot-ledger"
+version: "0.1.0"
+date-released: "2026-07-12"
+license: MIT
+authors:
+  - family-names: Lee
+    given-names: Sangkeum
+    orcid: "https://orcid.org/0000-0001-6918-124X"
+    affiliation: "Hanbat National University"
+repository-code: "https://github.com/ECOAIlab/gk2a-building-iot-ledger"
+abstract: "Reference implementation for effective-sample-size, partial-F power, resampling, bootstrap, and provenance-tiered reproducibility ledgers for manuscript NCOMMS-26-056841. This software does not reproduce empirical GK-2A/building-IoT MI/CV values because raw data and the original analysis pipeline are unavailable in this repository."
