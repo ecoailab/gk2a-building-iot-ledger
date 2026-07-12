@@ -1,0 +1,15 @@
+quantity	input	value
+effective_sample_size	n=2007;rho=0.88	128.106382978723
+mde_delta_r2	n_eff=128.1	0.0617874308169541
+mde_delta_r2	n_eff=133.0	0.0594926256468365
+mde_delta_r2	n_eff=250.0	0.0315305105325681
+mde_delta_r2	n_eff=500.0	0.0157314307757484
+mde_delta_r2	n_eff=1000.0	0.00785728072132015
+mde_delta_r2	n_eff=2000.0	0.00392653440092202
+required_effective_sample_size	delta_r2=0.01	785.957633347357
+required_effective_sample_size	delta_r2=0.02	393.514312471543
+required_effective_sample_size	delta_r2=0.03	262.699665997513
+required_effective_sample_size	delta_r2=0.05	158.047554162996
+required_effective_sample_size	delta_r2=0.06	131.884351364248
+partial_f_power	n_eff=133;delta_r2=0.01	0.20137916848086
+partial_f_power	n_eff=133;delta_r2=0.06	0.803530782660339
