@@ -1,0 +1,76 @@
+[project]
+name = "gk2a-building-iot-ledger"
+version = "0.1.0"
+description = "Reference implementation for NCOMMS-26-056841 effective-sample-size, power, resampling, and reproducibility ledgers."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Sangkeum Lee", email = "" }]
+dependencies = [
+  "matplotlib>=3.10.0",
+  "numpy>=2.0.0",
+  "scipy>=1.14.0",
+]
+
+[project.scripts]
+gk2a-verify-arithmetic = "gk2a_building_iot_ledger.cli:verify_arithmetic_main"
+gk2a-generate-figures = "gk2a_building_iot_ledger.cli:generate_figures_main"
+gk2a-generate-tables = "gk2a_building_iot_ledger.cli:generate_tables_main"
+gk2a-write-checksums = "gk2a_building_iot_ledger.cli:write_checksums_main"
+gk2a-verify-checksums = "gk2a_building_iot_ledger.cli:verify_checksums_main"
+
+[dependency-groups]
+dev = [
+  "basedpyright>=1.31.0",
+  "pytest>=8.3.0",
+  "ruff>=0.12.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gk2a_building_iot_ledger"]
+
+[tool.pytest.ini_options]
+addopts = "--strict-config --strict-markers"
+testpaths = ["tests"]
+
+[tool.basedpyright]
+include = ["src", "tests"]
+typeCheckingMode = "all"
+pythonVersion = "3.11"
+reportExplicitAny = "error"
+# NumPy/SciPy/Matplotlib expose partially unknown return/member types in current stubs.
+# Project code still forbids explicit Any, casts, and type-ignore comments.
+reportAny = "none"
+reportUnknownMemberType = "none"
+reportImplicitOverride = "none"
+reportUnusedCallResult = "none"
+reportMissingTypeStubs = "none"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+  "COM812",
+  "D203",
+  "D213",
+  "EM101",
+  "ISC001",
+  "PERF401",
+  "PLR0913",
+  "TC003",
+  "TRY003",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["D100", "D103", "PLR2004", "S101"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
